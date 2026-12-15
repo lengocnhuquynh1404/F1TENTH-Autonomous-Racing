@@ -30,5 +30,6 @@ python3 -m unittest path_planning.test_reference_astar
 The command accepts an existing map YAML, explicit start and goal world coordinates, clearance radius and a new output CSV. Synthetic-grid tests are included but have not been executed in the target environment. Do not replace the racing CSV with the reference output.
 
 ## Pending evidence
+[Uploading smoothed_path.csv…]()
 
 <img width="448" height="842" alt="path_overlay" src="https://github.com/user-attachments/assets/b530c7d3-76db-40ac-b3bb-e776d52330cb" />
