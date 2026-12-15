@@ -31,5 +31,4 @@ python3 path_smoothing/scripts/close_f2_v3.py --workspace "$HOME/autodrive_ws"
 The closure script refuses to overwrite an existing closed path. Preserve the prior output and inspect the new candidate report; an open path is not approved for driving. Offline clearance screening uses an approximate footprint and does not certify collision-free motion.
 
 ## Evidence status
-
-Source snapshots added. Actual planner input CSVs, map, final `closed_path.csv`, candidate report, trajectory plots and demonstration video remain to be archived. Exact equivalence to the installed experiment files has not been verified.
+<img width="1765" height="2966" alt="F2_V3_Closed_Path" src="https://github.com/user-attachments/assets/57421d40-4541-4b8c-a693-f353c639f70d" />
