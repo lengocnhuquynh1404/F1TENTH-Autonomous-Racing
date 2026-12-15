@@ -1,26 +1,22 @@
 # System Architecture
 
-## Autonomy workflow
+## Offline pipeline
 
-1. **Simulation and sensing:** obtain the vehicle sensor data and simulator state.
-2. **Mapping:** create or load an occupancy-grid map.
-3. **Global planning:** compute a route through the mapped track.
-4. **Path smoothing:** convert the route into a continuous trajectory suitable for tracking.
-5. **Control:** calculate steering and speed commands to follow the trajectory.
-6. **Evaluation:** measure laps, detect invalid runs, preserve logs, and record ROS 2 data.
+Original occupancy map -> planning-only virtual-wall map -> reported A* global planner -> candidate waypoints -> cubic spline smoothing and quintic-Hermite closure -> validated closed CSV.
 
-## Data interfaces
+The original occupancy map is used for clearance checks. The global planner implementation and map data must still be archived.
 
-Document the actual topic names, message types, coordinate frames, and CSV schema used by the current implementation here. Verify them with the running ROS 2 graph before treating this document as final.
+## Runtime interfaces
 
-| Stage | Input | Output | Current implementation |
-|---|---|---|---|
-| Mapping | Sensor observations | Occupancy map | To be documented |
-| Planning | Map, start and goal | Global route | To be documented |
-| Smoothing | Planned waypoints | Smoothed trajectory CSV | To be documented |
-| Control | Vehicle state, trajectory | Drive command | To be documented |
-| Evaluation | Lap events and telemetry | Lap-time records | To be documented |
+| Interface | Topic | Type in controller source |
+|---|---|---|
+| Position | /autodrive/f1tenth_1/ips | geometry_msgs/msg/Point |
+| Orientation | /autodrive/f1tenth_1/imu | sensor_msgs/msg/Imu |
+| Throttle feedback | /autodrive/f1tenth_1/throttle | std_msgs/msg/Float32 |
+| Steering command | /autodrive/f1tenth_1/steering_command | std_msgs/msg/Float32 |
+| Throttle command | /autodrive/f1tenth_1/throttle_command | std_msgs/msg/Float32 |
+| Path visualization | /smoothed_path | nav_msgs/msg/Path |
 
-## Coordinate frames
+These interfaces are from the included controller snapshot; verify the live graph, actual frames and additional sensor types on the installed simulator. The controller estimates speed from IPS samples and uses IMU yaw. The map frame is configured as map, the vehicle frame as f1tenth_1. TF is recorded for visualization, not used as the controller's pose source.
 
-Record the map, vehicle, and sensor frame names and their TF relationships after validating them in the target launch configuration.
+The lap report runs periodically and after each counted lap. Bag recording runs alongside the controller and may increase transport and CPU load. The exact source revision deployed in the simulator should be captured with every experiment.

@@ -1,15 +1,7 @@
-# ROS 2 Rosbag
+# ROS 2 Bag
 
-Place experiment recordings here, or link to externally hosted archives when repository size limits make that preferable.
+[Recording guide and verification](f2_recording.md) · [Experimental LiDAR QoS](bag_qos.yaml)
 
-For every recording, provide:
+The required five-topic recording contains LiDAR, steering feedback, throttle feedback, TF and TF Static. It does not contain IPS, IMU or the steering/throttle command topics. For full controller replay, a separate experiment including the required state and command topics is needed.
 
-- Run ID and date.
-- ROS 2 distribution and simulator version.
-- Exact recording command.
-- Recorded topic names.
-- Duration and storage size.
-- Output of `ros2 bag info`.
-- Related video and lap-time CSV.
-
-Do not commit large bag directories without checking GitHub file-size limits.
+**Status:** procedure documented; actual bag directory, metadata, message counts and download link pending. Large bag archives should be shared through an appropriate file hosting mechanism instead of ordinary Git history.
