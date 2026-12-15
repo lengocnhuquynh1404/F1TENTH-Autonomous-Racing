@@ -33,7 +33,7 @@ python3 -m mapping.occupancy_grid ~/autodrive_ws/F1tenth_Map/f2.yaml \
 
 ## Map metadata 
 <img width="206" height="357" alt="f2" src="https://github.com/user-attachments/assets/03aa52d4-91f5-455d-8e0f-fb15c33b4ed6" />
-[Uploading f2.yaml…]()
+
 
 
 ```yaml
