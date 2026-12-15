@@ -6,6 +6,19 @@ This project develops a map-based racing pipeline for the F1TENTH-style vehicle 
 
 > **Development status:** Controller and offline smoothing source snapshots are available. An eight-lap partial trial has been reported; the final ten-lap result, collision verification, map/planner inputs and recorded evidence remain pending.
 
+## Assignment — explanations and source code (40 points)
+
+The four required technical sections are indexed directly below. Each section contains its algorithm explanation and links to Python source.
+
+| Required category | Explanation | Code | Source status |
+|---|---|---|---|
+| Mapping (10) | [Map representation and processing](mapping/README.md) | [occupancy_grid.py](mapping/occupancy_grid.py) | Extracted map-processing logic; original map acquisition and assets pending |
+| Path planning (10) | [A* algorithm](path_planning/README.md) | [reference_astar.py](path_planning/reference_astar.py) | Independent reference only; exact teacher planner pending |
+| Path smoothing (10) | [Spline and closure methods](path_smoothing/README.md) | [smooth_f2_v3.py](path_smoothing/scripts/smooth_f2_v3.py), [close_f2_v3.py](path_smoothing/scripts/close_f2_v3.py) | Development snapshots |
+| Control (10) | [Adaptive Pure Pursuit and PID](control/README.md) | [pid_controller_node.py](control/source/pid_controller_node.py), [parameters](control/config/pid_f2_v34.example.yaml) | Development snapshot |
+
+The reference A* and inspection CLI were added for explanation and offline comparison; neither is evidence of the original F2 test. The actual map, authorized course planner source, trajectory CSV and demonstration evidence must be archived for the final submission.
+
 ## Experimental highlights
 
 | Metric | Reported F2 result |
@@ -70,8 +83,8 @@ The current test configuration uses base speed 9.0, minimum speed 5.0, normalize
 
 | Category | Points | Evidence status |
 |---|---:|---|
-| Mapping | 10 | Explanation added; actual map, mapping source/procedure and video pending |
-| Path planning | 10 | Explanation added; exact teacher planner source, generated route and video pending |
+| Mapping | 10 | Map-processing code and explanation added; actual map, acquisition procedure and video pending |
+| Path planning | 10 | A* reference code and explanation added; exact teacher planner, generated route and video pending |
 | Path smoothing | 10 | Python snapshots added; inputs, final CSV, plot and video pending |
 | Control | 10 | Python snapshot, example parameters and run instructions added; full package and video pending |
 | ROS 2 bag | 10 | Recording instructions and QoS example added; recording archive and message counts pending |
