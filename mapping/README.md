@@ -26,9 +26,15 @@ The available [smoothing code](../path_smoothing/scripts/smooth_f2_v3.py) and [c
 ```bash
 python3 -m mapping.occupancy_grid ~/autodrive_ws/F1tenth_Map/f2.yaml \
   --point -0.231 7.580
-```
+```image: f2.pgm
+mode: trinary
+resolution: 0.05
+origin: [-4.95, -8.99, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25
 
-This script requires the actual map and NumPy, SciPy, Pillow and PyYAML. The extracted implementation assumes an unrotated trinary map. The CLI is new and has not been tested against F2. It provides code for map representation and processing, not the missing original map acquisition/SLAM code.
+
 
 ## Evidence still required
 
