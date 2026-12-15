@@ -75,7 +75,13 @@ With the vehicle at Start, valid DRY RUN, healthy sensors, no fault and Autonomo
 ```bash
 ros2 param set /pid_controller_node enable_motion true
 ```
+```ros2 param set```: sets the value of a parameter on a live node.
+```/pid_controller_node```: the full name of the target node (the leading / means it is in the root namespace). The node must already be running.
+enable_motion: the name of the parameter to change.
+```true```: the new value. ROS 2 infers the type from the text, so true becomes a boolean.
+What it likely does
 
+The name suggests that pid_controller_node has a safety flag. While enable_motion is false, the node probably computes control but does not send drive commands (speed/steering) to the car. Setting it to true allows the car to actually move. This is a common pattern so the car does not drive off unexpectedly at startup.
 After completing the run, or immediately if tracking becomes unsafe:
 
 ```bash
