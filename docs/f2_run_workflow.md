@@ -49,7 +49,7 @@ ros2 param set /pid_controller_node min_speed 0.0 &&
 ros2 param set /pid_controller_node base_speed 9.00 &&
 ros2 param set /pid_controller_node min_speed 5.00 &&
 ros2 param set /pid_controller_node max_throttle 0.036 &&
-ros2 param set /pid_controller_node min_lookahead_m 0.80 &&
+ros2 param set /pid_controller_node min_lookahead_m 0.85 &&
 ros2 param set /pid_controller_node debug_logging false
 ```
 
