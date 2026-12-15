@@ -15,18 +15,18 @@ export F2_SKIP_CAMERA=1
 ros2 launch autodrive_f1tenth simulator_bringup_rviz.launch.py \
   2>&1 | tee ~/autodrive_ws/bridge_test_fast.log
 ```
-1. ros2 launch autodrive_f1tenth simulator_bringup_rviz.launch.py
+1. ```ros2 launch autodrive_f1tenth simulator_bringup_rviz.launch.py```
 ros2 launch: runs a ROS 2 launch file, which can start multiple nodes at once.
 autodrive_f1tenth: the name of the ROS 2 package (from the AutoDRIVE project for the F1TENTH car).
 simulator_bringup_rviz.launch.py: a launch file (written in Python) inside that package. Judging by its name, it typically brings up the connection to the simulator (the bridge between the simulator and ROS 2) and also opens RViz to visualize data (LiDAR, camera, odometry, TF, etc.).
-2. 2>&1
+2. ```2>&1```
 Linux has 2 output streams: stdout (1) and stderr (2).
 2>&1 redirects stderr into stdout, so both normal logs and error logs go through the same stream.
 This matters for ROS 2 because most ros2 launch logs (INFO, WARN, ERROR) are printed to stderr. Without 2>&1, tee would not capture them.
-3. | tee ~/autodrive_ws/bridge_test_fast.log
-| (pipe): sends all output of the command on the left to the command on the right.
-tee: both prints to the screen and writes to a file.
-~/autodrive_ws/bridge_test_fast.log: the log file saved in the autodrive_ws workspace folder. The name suggests you are testing the bridge in a "fast" mode.
+3. ```| tee ~/autodrive_ws/bridge_test_fast.log```
+```| (pipe)```: sends all output of the command on the left to the command on the right.
+```tee```: both prints to the screen and writes to a file.
+```~/autodrive_ws/bridge_test_fast.log```: the log file saved in the autodrive_ws workspace folder. The name suggests you are testing the bridge in a "fast" mode.
 Connect the simulator to the Bridge. The camera-skip option only has an effect if supported by the installed Bridge. Close unnecessary visualization windows to reduce load.
 
 ## Terminal 2 — Controller
