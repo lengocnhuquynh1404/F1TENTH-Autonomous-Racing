@@ -23,11 +23,11 @@ The reference A* and inspection CLI were added for explanation and offline compa
 
 | Metric | Reported F2 result |
 |---|---:|
-| Completed laps in partial run | 8 / 10 |
-| Fastest completed lap | 37.450 s |
-| Mean of eight completed laps | 37.650 s |
-| Total of eight completed laps | 301.200 s |
-| Normalized throttle limit for this trial | 0.037 |
+| Completed laps in partial run | 10 / 10 |
+| Fastest completed lap | 42.300s |
+| Mean of ten completed laps | 42.970 s |
+| Total of eight completed laps | 429.700 s |
+| Normalized throttle limit for this trial | 0.036 |
 | Reported closed trajectory length | 35.102 m |
 | Reported unique waypoints | 703 |
 
