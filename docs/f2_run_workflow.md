@@ -73,7 +73,17 @@ ros2 param set /pid_controller_node max_throttle 0.036 &&
 ros2 param set /pid_controller_node min_lookahead_m 0.85 &&
 ros2 param set /pid_controller_node debug_logging false
 ```
+Parameter commands
 
+They are chained with &&, so they run in order and stop at the first failure.
+
+Parameter	Value	Likely meaning
+enable_motion	false	Motion disabled (safety flag)
+min_speed|	0.0, then 5.00|	Minimum speed|
+base_speed|	9.00|	Nominal/target speed|
+max_throttle|	0.036|	Upper limit on throttle command|
+min_lookahead_m|	0.85|	Minimum lookahead distance, in meters (pure-pursuit style)|
+debug_logging|	false|	Turns off verbose debug logs|
 ## Terminal 4 — ROS 2 bag
 
 Follow the [recording guide](../rosbag/f2_recording.md) before enabling motion. Confirm all five subscriptions and a stable dry run. If sensors become stale with recording enabled, stop and diagnose instead of bypassing guards.
