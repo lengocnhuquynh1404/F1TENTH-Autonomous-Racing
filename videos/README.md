@@ -11,4 +11,3 @@ No video URL has been supplied for this update. Add actual viewable recordings a
 | Lap timing | Pending | Controller lap report |
 | Test 1 | Pending | Uninterrupted ten-lap run, no wall collision |
 | Test 2 | Pending | Fastest valid lap from the required run |
-| ROS 2 Bag | Pending | Recording, ros2 bag info and replay/visualization where appropriate |
