@@ -23,8 +23,8 @@ The available [smoothing code](../path_smoothing/scripts/smooth_f2_v3.py) and [c
 4. Compute Euclidean distance to the nearest non-free cell, including the map boundary, and multiply by resolution to obtain approximate metric clearance.
 5. Transform sampled points of the assumed vehicle footprint by its heading and evaluate their minimum clearance. Outside-map points receive zero clearance.
 
+
 ```bash
-python3 -m mapping.occupancy_grid ~/autodrive_ws/F1tenth_Map/f2.yaml \
   --point -0.231 7.580
 ```image: f2.pgm
 mode: trinary
@@ -36,6 +36,4 @@ free_thresh: 0.25
 
 
 
-## Evidence still required
 
-Archive the original map YAML and referenced image, the map acquisition or loading code and launch/configuration files, the virtual-wall planning map and image, a map screenshot and video. Keep YAML image paths portable and do not replace the original map with the planning-only map. The actual map files and the original mapping procedure have not been provided to this repository update.
