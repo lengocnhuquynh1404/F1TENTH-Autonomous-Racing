@@ -43,7 +43,17 @@ ros2 launch f1tenth_pid_controller pid_control_launch.py \
   waypoints_csv_path:=$HOME/autodrive_ws/waypoints_f2_v3_closed/closed_path.csv \
   2>&1 | tee ~/autodrive_ws/pid_test_f2_v34_fast.log
 ```
+Parameter commands
 
+They are chained with &&, so they run in order and stop at the first failure.
+
+Parameter	Value	Likely meaning
+enable_motion	false	Motion disabled (safety flag)
+min_speed	0.0, then 5.00	Minimum speed
+base_speed	9.00	Nominal/target speed
+max_throttle	0.036	Upper limit on throttle command
+min_lookahead_m	0.85	Minimum lookahead distance, in meters (pure-pursuit style)
+debug_logging	false	Turns off verbose debug logs
 Leave this terminal running. Wait for fresh IPS/IMU and valid DRY RUN.
 
 ## Terminal 3 — Configure
