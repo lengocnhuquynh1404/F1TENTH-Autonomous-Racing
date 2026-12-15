@@ -1,5 +1,7 @@
 # Global Path Planning
 
+**[Detailed code explanation — functions, code excerpts and execution flow](CODE_EXPLANATION.md)**
+
 The reported F2 development workflow uses the course-provided A* global planner. A* evaluates path cost and a heuristic estimate to the goal on the mapped drivable region. The exact planner source must be archived and inspected to confirm its implementation, heuristic, connectivity and obstacle-inflation method.
 
 The local planner entry point was reported as `~/Global_Planner/src/f1tenth-global-planner-autodrive/scripts/plan_and_smooth.py`. The planning map includes a virtual wall to discourage an undesired shortcut. Candidate routes for radii 0.25 and 0.30 m were passed to the next offline smoothing stage.

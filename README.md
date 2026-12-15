@@ -19,6 +19,17 @@ The four required technical sections are indexed directly below. Each section co
 
 The reference A* and inspection CLI were added for explanation and offline comparison; neither is evidence of the original F2 test. The actual map, authorized course planner source, trajectory CSV and demonstration evidence must be archived for the final submission.
 
+## Detailed code explanations
+
+Each walkthrough includes excerpts from the checked-in Python files, direct source-line links, inputs and outputs, and explanations of individual functions and decisions.
+
+| Assignment component | Detailed code walkthrough |
+|---|---|
+| Mapping | [MapCheck, occupancy conversion and clearance](mapping/CODE_EXPLANATION.md) |
+| Path planning | [A* search, priority queue and route export](path_planning/CODE_EXPLANATION.md) |
+| Path smoothing | [Spline fitting, candidate checks and closed-loop construction](path_smoothing/CODE_EXPLANATION.md) |
+| Control | [ROS callbacks, Pure Pursuit, PID, safety guards and lap timing](control/CODE_EXPLANATION.md) |
+
 ## Demonstration video
 
 [Watch the submitted F1TENTH demonstration on YouTube](https://youtu.be/ImKODHwE1F0?si=--eYJZbXnhDeOvJb) · [Original video link](link%20youtube)

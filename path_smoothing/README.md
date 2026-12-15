@@ -1,5 +1,7 @@
 # Path Smoothing — F2 V3
 
+**[Detailed code explanation — functions, code excerpts and execution flow](CODE_EXPLANATION.md)**
+
 Two offline development scripts are included:
 
 - [smooth_f2_v3.py](scripts/smooth_f2_v3.py): parametric cubic spline search with SciPy `splprep/splev`; preserves endpoints using an affine correction, evaluates map-based sampled footprint clearance and curvature, and exports approximately 0.05 m spaced waypoints.

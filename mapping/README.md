@@ -1,5 +1,7 @@
 # Mapping — F2 occupancy grid
 
+**[Detailed code explanation — functions, code excerpts and execution flow](CODE_EXPLANATION.md)**
+
 The F2 controller and smoothing tools use a previously available occupancy map rather than running SLAM during the race. The development workspace used:
 
 | Item | Reported value |
@@ -25,14 +27,21 @@ The available [smoothing code](../path_smoothing/scripts/smooth_f2_v3.py) and [c
 
 
 ```bash
+python3 -m mapping.occupancy_grid ~/autodrive_ws/F1tenth_Map/f2.yaml \
   --point -0.231 7.580
-```image: f2.pgm
+```
+
+## Map metadata (provided example)
+
+```yaml
+image: f2.pgm
 mode: trinary
 resolution: 0.05
 origin: [-4.95, -8.99, 0]
 negate: 0
 occupied_thresh: 0.65
 free_thresh: 0.25
+```
 
 
 

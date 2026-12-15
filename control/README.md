@@ -1,5 +1,7 @@
 # Vehicle Control — F2 V3.4 Clean Lap Report
 
+**[Detailed code explanation — functions, code excerpts and execution flow](CODE_EXPLANATION.md)**
+
 [Controller source snapshot](source/pid_controller_node.py) · [Example parameters](config/pid_f2_v34.example.yaml) · [Runtime guide](../docs/f2_run_workflow.md)
 
 ## Control strategy
