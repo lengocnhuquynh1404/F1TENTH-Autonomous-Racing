@@ -29,4 +29,4 @@ The command accepts an existing map YAML, explicit start and goal world coordina
 
 ## Pending evidence
 
-Add the exact authorized teacher planner source with attribution and license, command/parameters, raw output CSV, route visualization and video. No replacement planner is represented as the actual implementation.
+<img width="448" height="842" alt="path_overlay" src="https://github.com/user-attachments/assets/b530c7d3-76db-40ac-b3bb-e776d52330cb" />
